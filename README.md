@@ -1,10 +1,11 @@
-<h1 align="center">Hi 👋, I'm Muhamad Haris Muhamad Faizal</h1>
+<h1 align="center">Hi 👋, I'm Haris</h1>
 <h3 align="center">Hi, I’m a second-year Bachelor of Computing student majoring in Software Engineering at Curtin University. I have a strong passion for technology, problem-solving, and building practical solutions that help others. I’m currently a committee member at ComSSA (Curtin Computer Science Students Association), where I tutor fellow students in core programming subjects including Python, Java, C, and Data Structures. I also contribute to organizing and directing events that support the computing community on campus. My technical journey started with Java and Python, and I have been actively working to expanding my skills into software development. I’m currently learning React and plan to explore full-stack development while growing my personal portfolio of software projects. I enjoy learning new languages and frameworks.</h3>
 
 - 📫 How to reach me **harisfaizal0213@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+<a href="https://linkedin.com/in/www.linkedin.com/in/haris-faizal-2453b816a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/haris-faizal-2453b816a" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
